@@ -1,0 +1,59 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Medical Management</title>
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <h1>Medical Management System</h1>
+
+    <div>
+        <h3 id="form-heading">Add New Patient</h3>
+
+        <form id="patient-form">
+
+            <input type="text" id="name"
+                   placeholder="Name" required>
+
+            <input type="number" id="age"
+                   placeholder="Age" required>
+
+            <input type="text" id="disease"
+                   placeholder="Disease" required>
+
+            <button type="submit" id="submit-btn">
+                Add Patient
+            </button>
+
+        </form>
+    </div>
+
+    <h3>Patients List</h3>
+
+    <table id="patients-table">
+
+        <thead>
+            <tr>
+                <th>Name</th>
+                <th>Age</th>
+                <th>Disease</th>
+                <th>Actions</th>
+            </tr>
+        </thead>
+
+        <tbody>
+            <!-- Patient records will appear here -->
+        </tbody>
+
+    </table>
+
+    <script src="app.js"></script>
+
+</body>
+</html>
